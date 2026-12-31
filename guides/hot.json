@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-31T07:04:07Z",
+ "updated": "2026-12-31T20:08:27Z",
  "hot": [
   {
    "asin": "B0F79S3788",
@@ -1748,6 +1748,11 @@
   }
  ],
  "themes": [
+  {
+   "key": "republic",
+   "label": "Republic Day sale",
+   "icon": "🇮🇳"
+  },
   {
    "key": "winter",
    "label": "Winter ready",
